@@ -1,0 +1,26 @@
+{
+  "name": "grokbot-playbook",
+  "displayName": "Grok Bot Playbook",
+  "version": "0.1.0",
+  "description": "Unofficial. A Claude Code skill for designing, setting up and running a team of Grok Bot bots for a business: 32 numbered rules with sources (accounts, roster, memory, approvals and credentials, routines and cost, the bot computer and templates), product facts and limits as of December 2026, setup blueprints and a first-day checklist, a bot card and job spec template, a paste-ready approval brief for the bot that builds your other bots, and four documented use cases.",
+  "author": {
+    "name": "Matt Zimak",
+    "url": "https://mattzimak.com"
+  },
+  "homepage": "https://github.com/mattzimak/grokbot-playbook",
+  "repository": "https://github.com/mattzimak/grokbot-playbook",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "grok-bot",
+    "grok",
+    "xai",
+    "ai-agents",
+    "agent-teams",
+    "approvals",
+    "automation",
+    "routines",
+    "playbook",
+    "skill",
+    "claude-code"
+  ]
+}

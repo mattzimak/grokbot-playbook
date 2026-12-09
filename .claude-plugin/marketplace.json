@@ -1,0 +1,19 @@
+{
+  "name": "mattzimak-grokbot",
+  "description": "Matt Zimak's field guide for running Grok Bot teams in a business, as a Claude Code skill.",
+  "owner": {
+    "name": "Matt Zimak",
+    "url": "https://mattzimak.com"
+  },
+  "plugins": [
+    {
+      "name": "grokbot-playbook",
+      "source": "./",
+      "description": "32 rules with sources, product facts, setup blueprints, a first-day checklist, a bot card template and an approval brief for the bot that builds your other bots. Start with /grokbot-playbook:grokbot-playbook.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Matt Zimak"
+      }
+    }
+  ]
+}
